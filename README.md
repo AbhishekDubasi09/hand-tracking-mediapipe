@@ -1,5 +1,4 @@
-
-## Real-Time Hand Tracking with MediaPipe and OpenCV
+# Real-Time Hand Tracking with MediaPipe and OpenCV
 
 This project demonstrates **real-time hand detection and tracking** using a webcam feed with **MediaPipe** and **OpenCV** in Python.
 
