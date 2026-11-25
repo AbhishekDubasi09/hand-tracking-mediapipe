@@ -13,6 +13,9 @@ cTIme =0
 
 while True:
     success, img = cap.read()
+    if not success:
+        print("Could not read a frame from the camera. Check the camera index in cv2.VideoCapture().")
+        break
     imgRGB = cv2.cvtColor(img, cv2.COLOR_BGR2RGB)
     results = hands.process(imgRGB)
     #print(results.multi_hand_landmarks)
@@ -37,4 +40,8 @@ while True:
                 (255, 0, 255), 3)
 
     cv2.imshow("image", img)
-    cv2.waitKey(1)
+    if cv2.waitKey(1) & 0xFF == ord('q'):
+        break
+
+cap.release()
+cv2.destroyAllWindows()

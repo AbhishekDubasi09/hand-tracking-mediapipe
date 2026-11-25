@@ -28,7 +28,7 @@ pip install -r requirements.txt
 python main.py
 ```
 
-Close the webcam window or press `Ctrl+C` in the terminal to stop. Demo clips and screenshots are in `works samples/`.
+Press `q` in the video window to stop. Demo clips and screenshots are in `works samples/`.
 
 ## License
 
